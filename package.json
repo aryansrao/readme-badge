@@ -1,0 +1,35 @@
+{
+  "name": "github-bento-card",
+  "version": "1.0.0",
+  "description": "Beautiful, animated GitHub profile cards for your README",
+  "main": "api/card.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "github",
+    "profile",
+    "card",
+    "readme",
+    "stats",
+    "badge",
+    "bento",
+    "svg"
+  ],
+  "author": "aryansrao",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aryansrao/github-bento-card.git"
+  },
+  "engines": {
+    "node": ">=14.x"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
